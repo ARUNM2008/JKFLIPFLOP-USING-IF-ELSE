@@ -64,7 +64,7 @@ endmodule
 Developed by: Arun M
 
 Register Number: 212225053001
-*/
+
 
 **RTL LOGIC FOR FLIPFLOPS**
 
